@@ -7639,6 +7639,83 @@
    "file": "skills/shyam/write-skill/SKILL.md",
    "updated": "2026-12-31",
    "seed": false
+  },
+  {
+   "name": "shyam-website-style-blueprint",
+   "description": "Kisi website ka style study karke reusable website blueprint aur SKILL.md banana",
+   "file": "skills/shyam/shyam-website-style-blueprint/SKILL.md",
+   "updated": "2026-12-31",
+   "seed": false
+  },
+  {
+   "name": "shyam-facebook-page-style-blueprint",
+   "description": "Facebook page ka content style study karke reusable blueprint aur SKILL.md banana",
+   "file": "skills/shyam/shyam-facebook-page-style-blueprint/SKILL.md",
+   "updated": "2026-12-31",
+   "seed": false
+  },
+  {
+   "name": "shyam-pinterest-style-blueprint",
+   "description": "Pinterest profile aur pins ka style study karke reusable blueprint aur SKILL.md banana",
+   "file": "skills/shyam/shyam-pinterest-style-blueprint/SKILL.md",
+   "updated": "2026-12-31",
+   "seed": false
+  },
+  {
+   "name": "shyam-instagram-reels-style-blueprint",
+   "description": "Instagram reels ka style study karke reusable blueprint aur SKILL.md banana",
+   "file": "skills/shyam/shyam-instagram-reels-style-blueprint/SKILL.md",
+   "updated": "2026-12-31",
+   "seed": false
+  },
+  {
+   "name": "shyam-thumbnail-title-style-blueprint",
+   "description": "YouTube thumbnail aur title style study karke reusable blueprint aur SKILL.md banana",
+   "file": "skills/shyam/shyam-thumbnail-title-style-blueprint/SKILL.md",
+   "updated": "2026-12-31",
+   "seed": false
+  },
+  {
+   "name": "shyam-course-sales-page-blueprint",
+   "description": "Course sales page ka funnel aur copy style study karke reusable blueprint banana",
+   "file": "skills/shyam/shyam-course-sales-page-blueprint/SKILL.md",
+   "updated": "2026-12-31",
+   "seed": false
+  },
+  {
+   "name": "shyam-canva-template-style-blueprint",
+   "description": "Canva template collection ka style study karke reusable blueprint banana",
+   "file": "skills/shyam/shyam-canva-template-style-blueprint/SKILL.md",
+   "updated": "2026-12-31",
+   "seed": false
+  },
+  {
+   "name": "shyam-etsy-digital-product-blueprint",
+   "description": "Etsy shop aur listings ka style study karke reusable blueprint banana",
+   "file": "skills/shyam/shyam-etsy-digital-product-blueprint/SKILL.md",
+   "updated": "2026-12-31",
+   "seed": false
+  },
+  {
+   "name": "shyam-amazon-kdp-book-blueprint",
+   "description": "Amazon KDP book listing aur style study karke reusable blueprint banana",
+   "file": "skills/shyam/shyam-amazon-kdp-book-blueprint/SKILL.md",
+   "updated": "2026-12-31",
+   "seed": false
+  },
+  {
+   "name": "shyam-ai-faceless-shorts-blueprint",
+   "description": "Faceless Shorts channel ka style study karke reusable blueprint banana",
+   "file": "skills/shyam/shyam-ai-faceless-shorts-blueprint/SKILL.md",
+   "updated": "2026-12-31",
+   "seed": false
+  },
+  {
+   "name": "shyam-video-style-blueprint",
+   "description": "YouTube channel ki video production style reverse-engineer karke reusable blueprint aur SKILL.md banana",
+   "file": "skills/shyam/shyam-video-style-blueprint/SKILL.md",
+   "updated": "2026-12-31",
+   "seed": false
   }
  ]
 }

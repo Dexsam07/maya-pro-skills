@@ -6,23 +6,23 @@ Format: `skills/<name>.md` frontmatter name+description, index.json me entry.
 
 ---
 
-## 1066 AI Skills Pack
+## 1077 AI Skills Pack
 
 **Owner / Developer:** Shyam Chaudhari — [@Dexsam07](https://github.com/Dexsam07)  
 **Brand:** DEX SHYAM TECH  
 **Contact:** pimek13248@rankbro.com
 
-1066 advance-level professional AI agent skills in one repo — curated for Claude Code, Codex, OpenCode, Antigravity, AntiGem and other AI coding agents.
+1077 advance-level professional AI agent skills in one repo — curated for Claude Code, Codex, OpenCode, Antigravity, AntiGem and other AI coding agents.
 
-## Total: 1066 skills
+## Total: 1077 skills
 
-- Shyam — 1066 skills
+- Shyam — 1077 skills
 
 ## Structure
 
 ```
 skills/
-  shyam/       # 1066 skills
+  shyam/       # 1077 skills
   maya-*.md    # 25 Maya skills
 SKILLS_CATALOG.md
 SKILLS_CATALOG.csv
