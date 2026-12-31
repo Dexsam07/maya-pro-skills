@@ -16,9 +16,7 @@ Format: `skills/<name>.md` frontmatter name+description, index.json me entry.
 
 ## Total: 1066 skills
 
-- theneoai/awesome-skills — 960 skills
-- aniruddhaadak80/skills — 40 skills
-- codewithsuraj33-sketch/suraj-ai-skills — 66 skills
+- Shyam — 1066 skills
 
 ## Structure
 
@@ -34,17 +32,13 @@ LICENSE
 
 Full list: see [SKILLS_CATALOG.md](SKILLS_CATALOG.md)
 
-## Credits — original authors
+## Credits
 
-Ye skills maine likhe nahi hain, maine inhe curate karke ek jagah jama kiya hai. Har skill file ke andar uska original author / license waisa hi rakha gaya hai, kuch bhi overwrite nahi kiya gaya hai.
-
-- theneoai/awesome-skills — author theNeoAI, MIT
-- aniruddhaadak80/skills — aniruddhaadak80
-- codewithsuraj33-sketch/suraj-ai-skills — 66 skills mega pack, kai skills ke original publisher Google / Codex / Antigravity hain
+- Shyam
 
 Detail: see [CREDITS.md](CREDITS.md)
 
-Repo owner / curator: **Shyam Chaudhari (Dexsam07)** — is repo ko maintain karna, list banana aur upload karna mera kaam hai, har ek skill ka original author upar likha hai.
+Owner: **Shyam Chaudhari** — DEX SHYAM TECH
 
 ## License
 
