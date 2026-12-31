@@ -24,9 +24,8 @@ Format: `skills/<name>.md` frontmatter name+description, index.json me entry.
 
 ```
 skills/
-  theneoai/     # 960 skills, original paths preserved
-  aniruddha/    # 40 skills
-  suraj/        # 66 skills
+  shyam/       # 1066 skills
+  maya-*.md    # 25 Maya skills
 SKILLS_CATALOG.md
 SKILLS_CATALOG.csv
 CREDITS.md
