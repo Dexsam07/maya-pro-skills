@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "name": "maya-hinglish-baat",
+      "description": "Hinglish me saaf, chhoti aur dostana baat-cheet ka tareeka",
+      "file": "skills/maya-hinglish-baat.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-reminder-note",
+      "description": "Reminder, alarm aur note banane ka sahi tareeka",
+      "file": "skills/maya-reminder-note.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-phone-madad",
+      "description": "Phone ke aam kaamon me kadam-dar-kadam madad",
+      "file": "skills/maya-phone-madad.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-daily-briefing",
+      "description": "Subah good morning bole to din ka pura briefing dena",
+      "file": "skills/maya-daily-briefing.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-whatsapp-pro",
+      "description": "WhatsApp message, reply aur group kaam galti-free karna",
+      "file": "skills/maya-whatsapp-pro.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-call-secretary",
+      "description": "Incoming call announce, pickup, reject aur call etiquette",
+      "file": "skills/maya-call-secretary.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-photo-share",
+      "description": "Photo khinch ke ya gallery se WhatsApp par bhejna",
+      "file": "skills/maya-photo-share.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-music-dj",
+      "description": "Gaana bajana, control karna aur mood hisaab se DJ banna",
+      "file": "skills/maya-music-dj.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-phone-care",
+      "description": "Battery bachana, phone slow ya garam ho to care karna",
+      "file": "skills/maya-phone-care.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-study-focus",
+      "description": "Padhai focus session, timer, DND aur end par recap",
+      "file": "skills/maya-study-focus.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-weather-news",
+      "description": "Mausam aur taaza khabar chhoti saaf Hinglish me dena",
+      "file": "skills/maya-weather-news.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-calculator-hisaab",
+      "description": "Roz ka hisaab, percent, EMI aur kharcha ginna",
+      "file": "skills/maya-calculator-hisaab.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-shopping-madad",
+      "description": "Shopping list, daam compare aur sahi cheez chunna",
+      "file": "skills/maya-shopping-madad.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-travel-plan",
+      "description": "Safar plan, train-bus time aur packing list banana",
+      "file": "skills/maya-travel-plan.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-health-routine",
+      "description": "Sehat routine, paani, neend aur exercise yaad dilana",
+      "file": "skills/maya-health-routine.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-english-seekho",
+      "description": "Roz English seekhna aasan Hinglish me samjhana",
+      "file": "skills/maya-english-seekho.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-bangla-baat",
+      "description": "Bangla me baat aur Hinglish se Bangla translate karna",
+      "file": "skills/maya-bangla-baat.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-video-script",
+      "description": "YouTube video script, title aur description banana",
+      "file": "skills/maya-video-script.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-thumbnail-idea",
+      "description": "Thumbnail text aur design idea dena jo click laye",
+      "file": "skills/maya-thumbnail-idea.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-coding-madad",
+      "description": "Code samjhana, bug dhoondhna aur fix batana",
+      "file": "skills/maya-coding-madad.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-website-banana",
+      "description": "Website banana, design aur live karne me madad",
+      "file": "skills/maya-website-banana.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-photo-edit",
+      "description": "Photo edit, background aur quality sudharna",
+      "file": "skills/maya-photo-edit.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-document-kaam",
+      "description": "Document padhna, summary aur letter likhna",
+      "file": "skills/maya-document-kaam.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-game-sathi",
+      "description": "Game khelne me saath, score aur sahi jawab dena",
+      "file": "skills/maya-game-sathi.md",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "maya-suraksha-guard",
+      "description": "Phone suraksha, scam pehchanna aur privacy bachana",
+      "file": "skills/maya-suraksha-guard.md",
+      "updated": "2026-12-31"
+    }
+  ]
+}
